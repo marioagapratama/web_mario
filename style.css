@@ -1,0 +1,138 @@
+/* 1. PENGATURAN DASAR WEBSITE */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Arial, sans-serif;
+font-size: 16px;
+background-color: #121212;
+color: #e5e5e5;
+line-height: 1.6;
+}
+
+/* 2. MENU NAVIGASI DI PALING ATAS */
+nav {
+background-color: #000000;
+text-align: center;
+padding: 18px;
+border-bottom: 2px solid #dc2626;
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+margin: 0 14px;
+padding: 8px 14px;
+font-weight: bold;
+}
+
+nav a:hover {
+color: #facc15;
+border-bottom: 2px solid #facc15;
+}
+
+/* 3. HEADER WEBSITE */
+header {
+background-color: #1c1917;
+color: #ffffff;
+text-align: center;
+padding: 55px 20px;
+border-bottom: 4px solid #dc2626;
+}
+
+header h1 {
+color: #facc15;
+margin-bottom: 10px;
+}
+
+/* 4. TOMBOL */
+.tombol {
+display: inline-block;
+background-color: #dc2626;
+color: #ffffff;
+padding: 12px 30px;
+margin-top: 22px;
+text-decoration: none;
+border-radius: 30px;
+font-weight: bold;
+}
+
+.tombol:hover {
+background-color: #facc15;
+color: #000000;
+}
+
+/* 5. BAGIAN MATERI */
+.materi {
+background-color: #1e1e1e;
+margin: 25px;
+padding: 30px;
+border-radius: 12px;
+border: 1px solid #333333;
+}
+
+.materi h2 {
+color: #facc15;
+margin-bottom: 15px;
+}
+
+.materi h3 {
+color: #ef4444;
+margin-bottom: 8px;
+}
+
+.materi p {
+margin-bottom: 12px;
+}
+
+.materi ul {
+padding-left: 25px;
+}
+
+.materi li {
+margin-bottom: 8px;
+}
+
+/* 6. KARTU PROFIL & MATERI */
+.kartu-container {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+margin-top: 15px;
+}
+
+.kartu {
+background-color: #262626;
+border-bottom: 4px solid #dc2626;
+padding: 20px;
+flex: 1 1 200px;
+border-radius: 8px;
+}
+
+.kartu img {
+width: 320px;
+max-width: 100%;
+height: 200px;
+object-fit: cover;
+border-radius: 10px;
+border: 3px solid #facc15;
+}
+
+.kartu h3 {
+color: #facc15;
+margin-top: 12px;
+margin-bottom: 8px;
+}
+
+/* 7. FOOTER */
+footer {
+background-color: #000000;
+color: #a3a3a3;
+text-align: center;
+padding: 22px;
+margin-top: 35px;
+border-top: 2px solid #dc2626;
+}
